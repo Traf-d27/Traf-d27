@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Mohammed Ayham 👋
 
-<!--
-**Traf-d27/Traf-d27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Engineering Student
 
-Here are some ideas to get you started:
+## About Me
+- Interested in Artificial Intelligence and Machine Learning
+- Building Arduino and IoT-based projects
+- Learning Database Management Systems and Operating Systems
+- Exploring Software Development and Problem Solving
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Python
+- C
+- SQL
+- Git & GitHub
+- Arduino
+- Machine Learning Fundamentals
+
+## Featured Repositories
+- Artificial Intelligence Lab Projects
+- DBMS Projects
+- Operating Systems Lab
+- Arduino Environmental Monitoring System
+
+## Currently Learning
+- Machine Learning
+- Data Structures & Algorithms
+- Software Engineering
+
+## Connect With Me
+- LinkedIn: www.linkedin.com/in/mohammed-ayham-927904351
